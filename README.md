@@ -4,10 +4,6 @@
 
 2026 年 9 月からは、企業向けの生成 AI 研修の講師と、研修のあとに社内のシステムと AI をつなぐ実装支援を、個人で受けています。
 
-- サイト: https://nagaihd.com/
-- プロフィールと経歴: https://nagaihd.com/profile
-- 研修のあとの実装支援: https://nagaihd.com/after-training
-
 ## 経歴
 
 | 時期 | していたこと |
@@ -30,7 +26,6 @@
 
 - Zenn（技術の記事 44 本）: https://zenn.dev/takuyanagai0213
 - note（研修と AI の仕事の記事）: https://note.com/harness_eng
-- 一覧: https://nagaihd.com/writing
 
 よく読まれている記事:
 
@@ -40,5 +35,5 @@
 
 ## 連絡
 
-研修、研修のあとの実装支援、技術顧問のご相談は、サイトの相談フォームからお願いします。
+研修、研修のあとの実装支援、技術顧問のご相談は、相談フォームからお願いします。
 https://nagai-r.nagataku021.workers.dev/lp-f
