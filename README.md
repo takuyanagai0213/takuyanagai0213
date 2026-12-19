@@ -36,4 +36,4 @@
 ## 連絡
 
 研修、研修のあとの実装支援、技術顧問のご相談は、相談フォームからお願いします。
-https://nagai-r.nagataku021.workers.dev/lp-f
+https://nagaihd.com/contact
